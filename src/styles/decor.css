@@ -1,0 +1,51 @@
+/* JN: textile surfaces and decorative PNG illustrations. */
+body{overflow-x:clip}
+:root{--fabric:url('/assets/images/decor/tecido-azul-escuro.png');--fabric-wash:rgba(7,17,29,.6)}
+.hero,.page-intro{isolation:isolate}
+.hero::after,.page-intro::before{content:"";position:absolute;inset:0 calc((100vw - 100%)/-2);z-index:-1;background:linear-gradient(90deg,var(--fabric-wash),transparent),var(--fabric) center/cover;pointer-events:none}
+.page-intro{position:relative}
+.catalog-preview{background:linear-gradient(var(--fabric-wash),var(--fabric-wash)),var(--fabric) center/cover}
+.quality-patch{background:linear-gradient(var(--fabric-wash),var(--fabric-wash)),var(--fabric) center/cover}
+.with-doodles{position:relative;padding-right:220px;min-height:170px}
+.catalog-preview .section-title{flex-wrap:wrap}
+.shirt-doodles{position:absolute;width:210px;height:175px;right:0;top:50%;transform:translateY(-50%);pointer-events:none;user-select:none}
+.shirt-doodles img{position:absolute;width:150px;height:auto;filter:drop-shadow(0 5px 5px #0002);transform-origin:50% 25%}
+.doodle-blue{left:0;top:0;transform:rotate(-13deg);animation:jn-sway-blue 5.5s ease-in-out infinite}
+.doodle-white{right:0;bottom:0;transform:rotate(12deg);animation:jn-sway-white 6.2s ease-in-out infinite}
+@keyframes jn-sway-blue{0%,100%{transform:translate(0,0) rotate(-13deg)}50%{transform:translate(5px,-6px) rotate(-7deg)}}
+@keyframes jn-sway-white{0%,100%{transform:translate(0,0) rotate(12deg)}50%{transform:translate(-5px,5px) rotate(6deg)}}
+#servicos{position:relative;padding-bottom:125px}
+#servicos::after{content:"";position:absolute;bottom:5px;left:5%;width:90%;height:90px;background:url('/assets/images/decor/linha-azul.png') center/100% 100% no-repeat;pointer-events:none;opacity:.7}
+.site-footer{position:relative;margin-top:55px;background:linear-gradient(var(--fabric-wash),var(--fabric-wash)),var(--fabric) center/cover}
+.footer-needle{height:0;position:relative;pointer-events:none}
+.footer-needle img{position:absolute;width:220px;height:auto;right:0;bottom:-10px;transform:rotate(-4deg)}
+.theme-toggle{flex-shrink:0;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--blue);font-size:22px;display:grid;place-items:center;line-height:1;padding:0}
+ :root[data-theme="light"]{--bg:#fafbfc;--surface:#f0f3f6;--surface-2:#e6edf2;--ink:#111c28;--muted:#526273;--blue:#007faf;--line:#cbd5df;--fabric:url('/assets/images/decor/tecido-branco.png');--fabric-wash:rgba(255,255,255,.5);color-scheme:light}
+[data-theme="light"] .site-header{background:rgba(250,251,252,.96)}
+[data-theme="light"] nav a{color:#526273}
+[data-theme="light"] nav a[aria-current],[data-theme="light"] nav a:hover{color:#007faf}
+[data-theme="light"] .ticker{background:#edf4f7;border-color:#bacbd4}
+[data-theme="light"] .button.light{background:#fff;color:#132536}
+[data-theme="light"] .cta-banner{color:white}
+[data-theme="light"] .step-icon,[data-theme="light"] .product-bottom small,[data-theme="light"] .swatches>span,[data-theme="light"] .footer-bottom,[data-theme="light"] .footer-bottom a{color:#526273}
+[data-theme="light"] .filter{color:#455767;border-color:#9baeba}
+[data-theme="light"] .filter.active{color:#fff;border-color:var(--blue)}
+[data-theme="light"] .filter:hover{color:#00668d;border-color:var(--blue)}
+[data-theme="light"] .filter.active:hover{color:#fff}
+[data-theme="light"] .button.secondary{color:var(--ink);border-color:var(--line)}
+[data-theme="light"] .catalog-preview{border-color:var(--line)}
+[data-theme="light"] .footer-bottom{border-color:var(--line)}
+@media(max-width:1100px){.header-inner{gap:16px}.with-doodles{padding-right:180px}.shirt-doodles{width:170px;height:150px}.shirt-doodles img{width:125px}}
+@media(max-width:650px){.theme-toggle{margin-left:auto}.header-inner{gap:12px}.with-doodles{padding-right:0}.page-intro.with-doodles{padding-bottom:160px}.catalog-preview .section-title.with-doodles{padding-bottom:135px}.shirt-doodles{top:auto;bottom:0;right:8px;transform:none;width:160px;height:140px}.shirt-doodles img{width:115px}.footer-needle img{width:170px}#servicos{padding-bottom:100px}#servicos::after{height:60px;bottom:12px}[data-theme="light"] nav{background:#f5f8fa}}
+@media(prefers-reduced-motion:reduce){.shirt-doodles img{animation:none}}
+:root[data-theme="light"] .quote-form,:root[data-theme="light"] dialog{background:var(--surface);border-color:var(--line)}
+:root[data-theme="light"] label,:root[data-theme="light"] .size-table th{color:var(--ink)}
+:root[data-theme="light"] input,:root[data-theme="light"] select,:root[data-theme="light"] textarea{background:#fff;border-color:#b8c7d2}
+:root[data-theme="light"] .quantity-summary{background:#dceef6}
+:root[data-theme="light"] .quantity-summary strong{color:#006990}
+:root[data-theme="light"] .form-error,:root[data-theme="light"] .danger{color:#a42525}
+:root[data-theme="light"] .form-result,:root[data-theme="light"] .local-notice{background:#e4f0f5;color:#19394a}
+:root[data-theme="light"] .form-result p,:root[data-theme="light"] .form-result a,:root[data-theme="light"] .local-notice p,:root[data-theme="light"] .local-notice code{color:#244e64}
+@media(max-width:1100px){.site-header .header-cta{display:none}}
+@media(max-width:850px){.site-header .menu-toggle{display:block;font-size:23px;border:1px solid var(--line);border-radius:3px;background:transparent;width:40px;height:38px;line-height:1}.site-header .theme-toggle{margin-left:auto}.site-header nav{display:none;position:absolute;left:0;right:0;top:77px;background:var(--surface);padding:22px;border-bottom:1px solid var(--line)}.site-header nav.open{display:flex;flex-direction:column;align-items:stretch;gap:0}.site-header nav a{padding:12px 10px;font-size:14px}.site-header nav a[aria-current]::after{display:none}}
+@media(max-width:650px){.site-header nav{top:71px}}
