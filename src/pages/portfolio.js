@@ -1,0 +1,6 @@
+import { shirt, cta, arrow } from '../components/shared.js';
+export function portfolio(products) {
+ products=['Normal','Oversized','Feminina'].map((category,i)=>products.find(p=>p.category===category)||{name:'Camiseta '+category,image:'/assets/images/shirt-'+(i+1)+'.webp',colors:['#088cc9']});
+ const ideas=[['01','Sua equipe. Sua identidade.','Uniformes para empresas','#17618c','EQUIPE\nJN',products[0]],['02','Uma ideia que vira coleção.','Marcas e coleções','#292d33','CRIAR.\nVESTIR.',products[1]],['03','Um momento para vestir.','Eventos e projetos','#d1cdc0','JUNTOS.',products[2]]];
+ return `<section class="page-intro container"><span class="eyebrow">POSSIBILIDADES / JN CONFECÇÕES</span><h1>Histórias que<br><em>vestem marcas.</em></h1><p>Imagine o que podemos criar juntos. Estas composições são exemplos de aplicação, enquanto preparamos as fotos dos trabalhos da JN.</p></section><section class="container portfolio-grid">${ideas.map(([n,t,d,c,l,p])=>`<article class="portfolio-card"><div class="portfolio-image"><span class="product-code">ESTUDO / ${n}</span>${shirt(p,{color:c,label:l})}<span class="portfolio-example">EXEMPLO ILUSTRATIVO</span></div><div><span class="eyebrow">${d}</span><h2>${t}</h2><a class="text-link" href="#orcamento">Criar meu projeto ${arrow}</a></div></article>`).join('')}</section>${cta()}`;
+}

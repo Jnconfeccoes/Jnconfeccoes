@@ -1,0 +1,5 @@
+[
+  {"id":"normal","name":"Camiseta normal","category":"Normal","fabric":"Malha de algodão","description":"O clássico que veste qualquer ideia. Caimento tradicional e conforto para o dia a dia.","image":"/assets/images/shirt-1.webp","minimum":10,"sizes":["PP","P","M","G","GG","XG"],"colors":["#eeeae1","#15191c","#088cc9","#213b55","#8b3040"]},
+  {"id":"oversized","name":"Camiseta oversized","category":"Oversized","fabric":"Malha de algodão","description":"Mais espaço para a sua identidade. Modelagem ampla, visual contemporâneo e presença.","image":"/assets/images/shirt-2.webp","minimum":10,"sizes":["P","M","G","GG","XG"],"colors":["#15191c","#eeeae1","#088cc9","#78806d","#b8a58e"]},
+  {"id":"feminina","name":"Camiseta feminina","category":"Feminina","fabric":"Malha de algodão","description":"Leveza e um caimento feito para acompanhar você. Personalize cada detalhe.","image":"/assets/images/shirt-3.webp","minimum":10,"sizes":["PP","P","M","G","GG","XG"],"colors":["#088cc9","#eeeae1","#15191c","#b77b85","#213b55"]}
+]

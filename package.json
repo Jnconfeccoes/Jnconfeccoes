@@ -1,0 +1,14 @@
+{
+  "name": "jn-confeccoes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site institucional e catálogo da JN Confecções",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist",
+    "test": "node --test"
+  }
+}
