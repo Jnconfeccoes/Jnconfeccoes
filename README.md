@@ -66,4 +66,4 @@ Valida pelo menos 10 peças combinadas e números inteiros. Oversized não possu
 
 Visual preto/grafite, azul da marca, títulos condensados, linhas tracejadas de costura, etiquetas e mockups. A logo e os três mockups vieram do site original. As artes de referência não puderam ser baixadas nesta sessão; a fidelidade exata às imagens aprovadas precisa de revisão com os arquivos disponíveis.
 
-Fontes Google têm fallback local. O site funciona sem as fontes remotas. Navegação por teclado, menu móvel, redução de movimento, labels e mensagens de validação foram previstos. Execute os testes e confira desktop/móvel antes da publicação.
+Fontes Google têm fallback local. O site funciona sem as fontes remotas. Navegação por teclado, menu móvel, redução de movimento, labels e mensagens de validação foram previstos. Execute os testes e confira desktop/móvel antes da publicaçã.
