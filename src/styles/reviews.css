@@ -1,0 +1,30 @@
+.review-section{margin-bottom:90px}
+.review-heading{display:flex;justify-content:space-between;align-items:end;gap:36px;margin-bottom:24px}
+.review-heading h2{margin-top:14px}.review-heading .eyebrow{color:var(--blue)}
+.review-intro{max-width:430px}.review-intro p{font-size:16px}
+.review-notice{padding:14px 18px;border:1px dashed var(--line);border-radius:10px;font-size:14px;background:var(--surface);margin-bottom:24px}
+.review-stage{height:670px;overflow:hidden;position:relative;perspective:1400px;isolation:isolate;mask-image:linear-gradient(transparent,#000 14%,#000 84%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 84%,transparent)}
+.review-perspective{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;width:88%;max-width:1100px;margin:0 auto;transform:rotateX(12deg) rotateY(-9deg) rotateZ(-6deg);transform-origin:50% 25%}
+.review-lane{min-width:0}.review-track{animation:review-rise 42s linear infinite;will-change:transform}
+.review-lane:nth-child(2) .review-track{animation-duration:48s;animation-direction:reverse;animation-delay:-14s}
+.review-lane:nth-child(3) .review-track{animation-duration:46s;animation-delay:-9s}
+.review-lane:hover .review-track,.review-lane:focus-within .review-track{animation-play-state:paused}
+.review-group{display:grid;gap:22px;padding-bottom:22px}
+.review-card{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface);box-shadow:0 12px 30px #0002;transition:border-color .2s,box-shadow .2s}
+.review-card:hover{border-color:var(--blue);box-shadow:0 8px 28px #089bd930}
+.review-photo{height:180px;position:relative;display:flex;justify-content:center;align-items:center;background:#dde5e9;overflow:hidden}
+.review-photo .shirt-mockup{width:185px;flex-shrink:0;transform:rotate(-7deg)}
+.review-photo .shirt-print{font-size:14px}.review-photo .product-photo{width:100%}
+.review-project-photo{height:245px;background:radial-gradient(ellipse at 50% 35%,#f5f3ed,#dce5e9)}
+.review-project-photo>img{width:88%;height:88%;object-fit:contain;transform:rotate(-5deg);filter:drop-shadow(5px 8px 5px #152a3a30)}
+.review-lane:nth-child(2) .review-project-photo{background:radial-gradient(ellipse at 50% 35%,#f0edf3,#dadfe8)}
+.review-copy .review-author{margin-bottom:5px;font-size:13px;font-weight:700}.review-author span{font-weight:400}
+.review-copy .review-project-name{font-size:12px;margin:0;line-height:1.5}
+.review-photo>span{position:absolute;bottom:12px;left:14px;background:#fff;color:#1a3544;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:800}
+.review-copy{padding:22px}.review-demo{font-size:10px;letter-spacing:1.2px;color:var(--blue);font-weight:800}
+.review-copy .review-description{margin:12px 0 16px;font-size:18px;font-weight:600;line-height:1.55;color:var(--ink)}
+.review-copy p{font-size:12px}.review-hint{text-align:center;font-size:13px;margin-top:18px}
+@keyframes review-rise{from{transform:translateY(0)}to{transform:translateY(-50%)}}
+@media(max-width:1000px){.review-perspective{gap:14px;width:94%}.review-group{gap:14px;padding-bottom:14px}.review-copy{padding:16px}.review-copy .review-description{font-size:16px}.review-photo{height:210px}.review-photo .shirt-mockup{width:165px}}
+@media(max-width:760px){.review-heading{align-items:start;flex-direction:column;gap:22px}.review-section{margin-bottom:55px}.review-stage{height:auto;padding:0;perspective:none;mask-image:none;-webkit-mask-image:none}.review-perspective{width:100%;transform:none;grid-template-columns:1fr}.review-track{animation:none;transform:none;will-change:auto}.review-duplicate,.review-hint{display:none}.review-group{padding-bottom:0}.review-copy{padding:22px}.review-copy .review-description{font-size:18px}.review-photo{height:210px}.review-photo .shirt-mockup{width:225px}.review-notice{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.review-stage{height:auto;padding:0;perspective:none;mask-image:none;-webkit-mask-image:none}.review-perspective{width:100%;transform:none}.review-track{animation:none;transform:none;will-change:auto}.review-duplicate,.review-hint{display:none}.review-card{transition:none}.review-group{padding-bottom:0}}

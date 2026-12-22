@@ -16,8 +16,22 @@ export function collectQuantities(entries) {
   if (total < brand.minimum) throw new Error('O pedido mínimo é de 10 peças no total. Você pode combinar modelos e tamanhos.');
   return {rows:selected,total};
 }
-export function quoteText(data, quantities, hasFiles = false) {
-  return ['Olá, JN Confecções! Gostaria de um orçamento.', '', 'Nome: '+data.name, 'WhatsApp: '+data.phone, data.company && 'Empresa: '+data.company, '', 'Total: '+quantities.total+' peças', ...quantities.rows.map(r => r.model+' / '+r.size+': '+r.quantity), '', 'Cor das camisetas: '+(data.color || 'A definir'), 'Cores da estampa: '+(data.print || 'A definir'), data.details && 'Detalhes: '+data.details, hasFiles && 'Vou anexar as referências da arte nesta conversa.'].filter(v => v !== false && v !== undefined).join('\n');
+export function quoteText(data, quantities) {
+  const models = brand.models.map(model => {
+    const sizes = brand.sizes.flatMap(size => {
+      const quantity = quantities.rows.filter(r => r.model === model && r.size === size && r.quantity > 0).reduce((sum,r) => sum + r.quantity,0);
+      return quantity ? [size+': '+quantity] : [];
+    });
+    return sizes.length ? [model,...sizes].join('\n') : '';
+  }).filter(Boolean);
+  return [
+    'Olá, JN Confecções! Gostaria de um orçamento.',
+    ['Nome: '+data.name,'WhatsApp: '+data.phone,data.company && 'Empresa: '+data.company].filter(Boolean).join('\n'),
+    'Total: '+quantities.total+' peças',
+    ...models,
+    ['Cor das camisetas: '+(data.color || 'A definir'),'Cores da estampa: '+(data.print || 'A definir'),data.details && 'Detalhes: '+data.details].filter(Boolean).join('\n'),
+    'Vou enviar a arte e as referências nesta conversa do WhatsApp.',
+  ].join('\n\n');
 }
 export function downloadJson(data, name) {
   const url = URL.createObjectURL(new Blob([JSON.stringify(data,null,2)], {type:'application/json'}));

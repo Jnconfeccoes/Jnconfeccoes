@@ -1,5 +1,5 @@
 /* Readable type, clear actions and continuous textile details. */
-body{font-size:16px;background:linear-gradient(var(--fabric-wash),var(--fabric-wash)),var(--fabric) center top/1672px auto repeat-y}
+body{font-size:16px;background:linear-gradient(var(--fabric-wash),var(--fabric-wash)),var(--fabric) center top/max(100%,1672px) auto repeat-y}
 body::before{display:none}
 .brand>span{font-size:30px;letter-spacing:-.7px;line-height:1.15}
 .brand b{font-size:23px;font-weight:700}
@@ -42,6 +42,13 @@ input,select,textarea{font-size:16px;padding:13px}input::placeholder,textarea::p
 .form-error,.form-result,.form-result a{font-size:15px}
 .footer-main>p,.footer-main>a:last-child{font-size:15px}.footer-bottom{font-size:12px;padding-bottom:90px}
 .contact-strip h2{font-size:44px}.contact-strip .eyebrow{font-size:13px}
+.social-actions{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap}
+.email-button{max-width:100%;text-align:left;gap:12px}.email-button svg{width:26px;height:26px;flex-shrink:0}.email-button span{min-width:0}.email-button small{display:block;font-size:12px;font-weight:500;line-height:1.5;overflow-wrap:anywhere}
+.footer-main{flex-wrap:wrap}.footer-main .social-actions{justify-content:flex-start}
+.instagram-button{background:#a32680;color:#fff;border-color:#a32680;overflow-wrap:anywhere}
+.instagram-button:hover{background:#822064;color:#fff}.instagram-button svg{width:25px;height:25px;flex-shrink:0}
+@media(min-width:1101px){.hero-art{width:min(100%,560px);justify-self:end}.hero-copy,.hero-art,.section-title>div{min-width:0}}
+@media(min-width:1800px){.container{width:min(1440px,calc(100% - 128px))}.hero{min-height:800px;gap:60px}.hero-art{width:600px;height:600px}.section{padding-block:110px}.product-grid{gap:32px}.quote-layout{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
 .whatsapp-button{background:#087f43!important;color:#fff!important;border-color:#087f43!important;display:inline-flex;align-items:center}
 .whatsapp-button:hover{background:#066536!important}.whatsapp-button svg{width:26px;height:26px;flex-shrink:0}
 .whatsapp-float{position:fixed;left:24px;bottom:24px;z-index:40;width:58px;height:58px;display:grid;place-items:center;background:#087f43;color:#fff;border:2px solid #ffffffb0;border-radius:50%;box-shadow:0 5px 20px #0004;transition:transform .2s}

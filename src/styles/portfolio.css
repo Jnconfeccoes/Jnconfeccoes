@@ -1,0 +1,29 @@
+.portfolio-opening{padding-top:40px;margin-bottom:70px}
+.portfolio-opening .review-heading{align-items:center;margin-bottom:24px}
+.portfolio-opening h1{font-size:clamp(48px,5vw,72px);margin-top:12px}
+.portfolio-instagram{padding-left:25px;border-left:2px solid var(--blue);flex-shrink:0}
+.portfolio-instagram .eyebrow{font-size:11px;letter-spacing:1.3px}
+.portfolio-instagram p{font-size:14px;line-height:1.65;margin:8px 0 14px}
+.portfolio-instagram .instagram-button{min-height:48px;font-size:15px}
+.portfolio-opening .review-stage{height:560px}
+.portfolio-opening .review-notice{background:none;border:0;padding:0;text-align:center;margin:16px 0 0;font-size:12px}
+.portfolio-opening .review-hint{margin-top:8px}
+.portfolio-projects .section-title h2{font-size:clamp(38px,4.5vw,58px)}
+.portfolio-projects .section-title>p{font-size:14px}
+.portfolio-projects .portfolio-grid{margin-bottom:25px}
+.portfolio-garment{min-height:0;aspect-ratio:1.1;border-radius:8px}
+.portfolio-garment::after{pointer-events:none;z-index:2;border-radius:3px}
+.portfolio-flip{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:transparent;cursor:pointer}
+.portfolio-flip:focus-visible{outline:3px solid var(--blue);outline-offset:-6px;border-radius:8px}
+.portfolio-flip img{position:absolute;left:9%;top:9%;width:82%;height:82%;object-fit:contain;transform:rotate(-6deg);filter:drop-shadow(10px 14px 10px #0003);transition:opacity .24s ease}
+.portfolio-flip .portfolio-back{opacity:0}
+.show-back .portfolio-front{opacity:0}.show-back .portfolio-back{opacity:1}
+.portfolio-garment .product-code{pointer-events:none;z-index:3}
+.portfolio-side{position:absolute;bottom:19px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:5px 12px;white-space:nowrap;border:1px solid #8a949c;background:#f5f7f9;color:#263542;border-radius:30px;font-size:12px;pointer-events:none;z-index:3}
+.portfolio-side span{color:#007faf;font-size:18px}
+.portfolio-project-copy h2{max-width:450px;font-size:clamp(40px,4.3vw,58px);margin:16px 0 20px}
+.portfolio-project-copy>p{font-size:16px;max-width:420px;margin-bottom:24px;line-height:1.8}
+.portfolio-photo-note{font-size:12px;margin-bottom:65px;color:var(--muted)}
+@media(min-width:1800px){.portfolio-opening .review-stage{height:620px}}
+@media(max-width:760px){.portfolio-opening{padding-top:26px;margin-bottom:50px}.portfolio-opening .review-heading{align-items:stretch;gap:20px}.portfolio-opening h1{font-size:48px}.portfolio-instagram{padding-left:16px}.portfolio-instagram p{font-size:13px;margin-bottom:10px}.portfolio-instagram p br{display:none}.portfolio-instagram .instagram-button{font-size:14px}.portfolio-opening .review-stage{height:auto}.portfolio-opening .review-notice{text-align:left}.portfolio-projects .section-title>p br{display:none}.portfolio-card,.portfolio-card:nth-child(2){grid-template-columns:1fr;direction:ltr;gap:24px}.portfolio-garment{aspect-ratio:1;min-height:0}.portfolio-project-copy h2{font-size:42px}.portfolio-side{bottom:17px}.portfolio-garment .product-code{top:19px}.portfolio-flip img{top:10%;height:80%}}
+@media(prefers-reduced-motion:reduce){.portfolio-opening .review-stage{height:auto}.portfolio-flip img{transition:none}}

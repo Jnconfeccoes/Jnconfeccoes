@@ -1,0 +1,46 @@
+{
+  "tool": "Built-in image generation",
+  "purpose": "Background extraction and catalogue presentation. Generated edits may differ from original photos.",
+  "assets": [
+    {
+      "output": "assets/images/reviews/mulheres-privilegiadas.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-1242ade3-9218-4bf9-a6bd-c160ae7373bd.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (pink T-shirt, burgundy woman holding Bible and flowers, text BÍBLIA and Mulheres Privilegiadas). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    },
+    {
+      "output": "assets/images/reviews/divas-do-asfalto.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-70ef24bf-93d3-429a-9c6c-969b3d75481e.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (black athletic T-shirt, pink DIVAS do asfalto, white runner and orange accents, CORRENDO JUNTAS, VOANDO LONGE!). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    },
+    {
+      "output": "assets/images/reviews/reacende-a-chama.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-c71a843a-5ab0-4221-831f-117383946ebc.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (brown T-shirt, white REACENDE A CHAMA around red and yellow flame). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    },
+    {
+      "output": "assets/images/reviews/terceirao-2025.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-37ff1d85-3977-4d53-bb91-6568d3815dd7.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (BACK view cream shirt, brown TERCEIRÃO hourglass 2025 NÓS SOMOS O FUTURO. and name Silva near hem). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    },
+    {
+      "output": "assets/images/reviews/taurus.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-38414d99-b00c-48ad-95dd-34168c76a4de.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (black sports T-shirt, blue bull symbol, white TAURUS GYM FITNESS). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    },
+    {
+      "output": "assets/images/reviews/festival-consumidor.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-effccf28-1de3-4d8a-8799-c697660f7d74.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (black T-shirt, multicolor festival do consumidor, white Renault diamond and JUBIABÁ). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    },
+    {
+      "output": "assets/images/reviews/minimos-detalhes.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-dded6a92-c32a-425f-b679-c8d0267229b2.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (white T-shirt, pink paint splatters, black Nos mínimos Detalhes and fine brush motif). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    },
+    {
+      "output": "assets/images/reviews/meu-amigo.png",
+      "source": "C:/Users/Coutinho/AppData/Local/Temp/codex-clipboard-666d4480-ce93-43b9-bd45-dfea5175b8c7.png",
+      "prompt": "Use case: background-extraction. Edit the attached photo for a JN Confecções portfolio carousel. Edit target: the single printed T-shirt in this photo (BACK view baby blue T-shirt, colorful child-friendly sheep sun rainbow and text Meu amigo ESPÍRITO SANTO). Remove mannequin completely, room, table, packaged shirts and social media counter. Isolate only the SAME garment on true transparent alpha background, no checkerboard. Clean professional photoreal catalogue presentation, entire shirt centered with both sleeves and hem visible, square canvas with 8% transparent margin. Keep the original shirt color, fabric texture and print artwork, logos, exact wording and layout faithfully unchanged; do not redesign or add text. Straighten gently into an upright floating invisible-mannequin shirt, keep the photographed front/back side. Soft balanced lighting, natural subtle folds, no props, no frame, no background, no cast ground shadow."
+    }
+  ]
+}
