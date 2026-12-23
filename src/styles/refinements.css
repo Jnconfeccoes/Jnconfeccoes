@@ -61,3 +61,18 @@ input,select,textarea{font-size:16px;padding:13px}input::placeholder,textarea::p
 @media(max-width:850px){.site-header nav{margin-left:0}.site-header .theme-toggle{margin-left:auto;order:3}.site-header .menu-toggle{order:4}.brand>span{font-size:28px}.brand b{font-size:22px}.brand small{font-size:9px}.hero-actions{flex-direction:row;align-items:center}.hero-actions .button{font-size:14px}.quote-layout{gap:30px}}
 @media(max-width:650px){.brand>span{font-size:25px}.brand b{font-size:20px}.brand small{font-size:8px;letter-spacing:.7px}.header-inner{gap:10px}.site-header .theme-toggle{width:38px;height:38px}.hero h1{font-size:90px}.hero-copy>p,.page-intro p,.section-title>p{font-size:16px}.hero-features{font-size:13px}.eyebrow{font-size:12px}.step p,.quality-list p{font-size:16px}.hero-actions .button{font-size:14px;padding:13px 15px}.section-title .button{align-self:flex-start}.catalog-preview .section-title.with-doodles{padding-bottom:150px}.product-bottom{flex-wrap:nowrap}.product-info>p{font-size:15px}.product-bottom small{font-size:13px}.product-code{font-size:11px}.product-badge{font-size:9px}.quote-form{padding:24px 14px}.quote-form legend{font-size:19px}.size-table th:first-child{width:52px}.size-table thead th{font-size:12px}.size-table td{padding:4px}.upload-field{padding:14px}.cta-banner{padding:30px 24px}.cta-banner>.button{max-width:100%}.footer-main .brand{width:100%}.footer-bottom{font-size:12px;padding-bottom:100px}.whatsapp-float{width:54px;height:54px;left:16px;bottom:16px}#servicos{padding-bottom:100px}#servicos::after{height:70px;background-size:auto 240px}}
 @media(prefers-reduced-motion:reduce){.product-card,.whatsapp-float{transition:none}.product-card:hover,.whatsapp-float:hover{transform:none}}
+
+/* One contact destination, shared by every page. */
+.site-footer#contato{scroll-margin-top:110px}
+.contact-footer{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,7vw,110px);padding-block:64px 56px;align-items:center}
+.contact-copy .brand{margin-bottom:38px;width:fit-content}.contact-copy .eyebrow{color:var(--blue)}
+.contact-copy h2{font-size:clamp(42px,4.2vw,64px);line-height:1.07;margin:14px 0 20px}.contact-copy>p{font-size:16px;line-height:1.8}
+.contact-channels{display:grid;gap:22px;min-width:0}.contact-channel-label{display:block;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:1.4px;margin-bottom:8px}
+.contact-channels .button{display:flex;justify-content:flex-start;min-height:66px;width:100%;font-size:16px;padding:16px 20px;line-height:1.5}
+.contact-channels .email-button small{font-size:13px}.contact-arrow{margin-left:auto}
+.site-footer .footer-bottom{gap:18px;flex-wrap:wrap}.site-footer .footer-needle img{width:170px;bottom:-18px;opacity:.8}
+/* Intrinsic width handles small screens; the track fills even ultrawide displays. */
+.ticker>.ticker-track{display:flex;align-items:center;justify-content:space-around;gap:clamp(24px,2.5vw,64px);min-width:100%;width:max-content;transform:none;padding-inline:28px}
+.ticker-track>span,.ticker-track>i{flex:none}.ticker .ticker-track>i{margin:0}
+@media(max-width:850px){.site-footer#contato{scroll-margin-top:92px}.contact-footer{gap:32px}.contact-channels .button{font-size:14px;padding:14px}.contact-copy h2{font-size:44px}}
+@media(max-width:650px){.site-footer#contato{scroll-margin-top:84px}.contact-footer{grid-template-columns:1fr;gap:30px;padding-block:36px 32px}.contact-copy .brand{margin-bottom:28px}.contact-copy h2{font-size:42px}.contact-copy>p{font-size:15px}.contact-channels{gap:18px}.contact-channels .button{font-size:15px;min-height:60px;padding:14px 16px}.contact-channel-label{font-size:10px}.contact-channels .email-button small{font-size:12px}.site-footer .footer-needle{display:none}}

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { access } from 'node:fs/promises';
 import { reviewWall } from '../src/components/review-wall.js';
 import { home } from '../src/pages/home.js';
+import { footer } from '../src/components/shared.js';
 
 test('mural mantém os oito projetos com descrições, sem depoimentos ou autores', async()=>{
  const html=reviewWall();
@@ -17,7 +18,9 @@ test('mural mantém os oito projetos com descrições, sem depoimentos ou autore
 });
 
 test('contato oferece o e-mail informado por um link mailto',()=>{
- const html=home([]);
+ const html=home([])+footer();
  assert.match(html,/href="mailto:jnconfeccoes02@gmail\.com"/);
  assert.match(html,/Enviar e-mail/);
+ assert.equal((html.match(/id="contato"/g)||[]).length,1);
+ assert.equal((html.match(/class="button instagram-button"/g)||[]).length,1);
 });

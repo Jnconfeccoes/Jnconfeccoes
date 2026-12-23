@@ -8,13 +8,14 @@ import { quote, bindQuote } from './pages/quote.js';
 
 import { loadCatalog } from './lib/store.js';
 const root=document.querySelector('#app');
-let cleanup, products;
+let cleanup, products, contactObserver;
 let theme='dark';
 try { theme=localStorage.getItem('jn-theme')==='light'?'light':'dark'; } catch {}
 document.documentElement.dataset.theme=theme;
 const titles={inicio:'Sua ideia, nossa costura.',catalogo:'Catálogo de modelos',portfolio:'Ideias para a sua marca',orcamento:'Peça seu orçamento',contato:'Fale com a JN'};
 function route(){
  cleanup?.();cleanup=null;
+ contactObserver?.disconnect();
  const [path,query='']=(location.hash.slice(1)||'inicio').split('?');
  const page=Object.hasOwn(titles,path)?path:'inicio',params=new URLSearchParams(query);
  let content;
@@ -25,6 +26,9 @@ function route(){
  else content=home(products);
  document.title=titles[page]+' | JN Confecções';
  root.innerHTML=header(page)+`<main id="conteudo" tabindex="-1">${content}</main>`+footer();
+ const floatingContact=root.querySelector('.whatsapp-float');
+ contactObserver=new IntersectionObserver(([entry])=>{floatingContact.hidden=entry.isIntersecting;},{threshold:0});
+ contactObserver.observe(root.querySelector('#contato'));
  root.querySelectorAll('.page-intro, .catalog-preview .section-title').forEach(el=>{el.classList.add('with-doodles');el.insertAdjacentHTML('beforeend',shirtDoodles());});
  const themeButton=root.querySelector('.theme-toggle');
  const syncTheme=()=>{themeButton.textContent=theme==='dark'?'☀':'☾';themeButton.setAttribute('aria-label',theme==='dark'?'Ativar tema claro':'Ativar tema escuro');themeButton.setAttribute('aria-pressed',String(theme==='light'));document.documentElement.dataset.theme=theme;};
